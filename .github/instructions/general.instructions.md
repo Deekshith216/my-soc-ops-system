@@ -4,6 +4,9 @@ applyTo: "**"
 
 # General Instructions
 
-## No Simple Browser
+**Mandatory Development Checklist (required):**
+- lint
+- build
+- test
 
-Never use the Simple Browser or `open_simple_browser` to preview the application. When running the app, just start it and confirm it's running — do not open any browser preview.
+Do not use the Simple Browser. Start the app and confirm it runs; avoid opening any browser preview.

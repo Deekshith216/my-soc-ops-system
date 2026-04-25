@@ -1,25 +1,45 @@
 🌐 [Português (BR)](README.pt_BR.md) | [Español](README.es.md)
 
-# Soc Ops
+# Soc Ops — Social Bingo for Real-World Mixers
 
-Social Bingo game for in-person mixers. Find people who match the questions and get 5 in a row!
+A lightweight FastAPI + Jinja2 app that turns networking into a simple, playful bingo: meet people who match the prompts and complete a line to win.
 
----
+Why it matters
+- Great icebreaker for meetups, workshops, and conferences
+- Fully local, privacy-friendly; runs offline in a dev environment
+- Easy to extend: questions, UI, and game rules are all editable
 
-## 📚 Lab Guide
+Quick demo
+1. Start the app:
 
-| Part | Title |
-|------|-------|
-| [**00**](https://copilot-dev-days.github.io/agent-lab-python/docs/step.html?step=00-overview) | Overview & Checklist |
-| [**01**](https://copilot-dev-days.github.io/agent-lab-python/docs/step.html?step=01-setup) | Setup & Context Engineering |
-| [**02**](https://copilot-dev-days.github.io/agent-lab-python/docs/step.html?step=02-design) | Design-First Frontend |
-| [**03**](https://copilot-dev-days.github.io/agent-lab-python/docs/step.html?step=03-quiz-master) | Custom Quiz Master |
-| [**04**](https://copilot-dev-days.github.io/agent-lab-python/docs/step.html?step=04-multi-agent) | Multi-Agent Development |
+```bash
+uv run uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+```
 
-> 📝 Lab guides are also available in the [`workshop/`](workshop/) folder for offline reading.
+2. Open `http://localhost:8000` in your browser and click "Start Game".
 
----
+Development checklist (required)
+- lint
+- build
+- test
 
-## 🚀 Getting Started
+Features
+- Generates a shuffled 5x5 bingo board with a free center
+- Toggle squares via htmx-powered endpoints
+- Server-side templates (Jinja2) and lightweight CSS/JS
 
-Head to **[Part 00: Overview](https://copilot-dev-days.github.io/agent-lab-python/step.html?step=00-overview)** for prerequisites and setup instructions.
+Contributing
+- Edit questions in `app/data.py` or add new templates in `app/static/templates`
+- Run lint and tests before submitting PRs:
+
+```bash
+uv run ruff check . && uv run pytest
+```
+
+Docs & workshop
+- Step-by-step workshop materials live in the `workshop/` folder for instructors and offline use.
+
+License
+- This project is MIT-licensed — see the `LICENSE` file.
+
+Enjoy! If you'd like, I can add a preview GIF, badges, or a short demo script next.
